@@ -1,0 +1,29 @@
+/* style.css */
+
+/* Atur font global */
+body {
+    font-family: 'Arial', sans-serif;
+    min-height: 100vh; /* Agar footer selalu di bawah */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Gaya Kustom untuk Navbar */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* Gaya Kustom untuk Tombol Utama (Primary) */
+.btn-primary {
+    background-color: #007bff; /* Biru Bootstrap */
+    border-color: #007bff;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Tambahkan gaya khusus lainnya di sini */
